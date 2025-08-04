@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enhancing Content and Building Forms</title>
+    <style>
+    table {
+      width: 60%;
+      border-collapse: collapse;
+      margin-top: 15px;
+    }
+    th, td {
+      border: 1px solid #ccc;
+      padding: 10px;
+      text-align: center;
+    }
+    form {
+      display: grid;
+      gap: 15px;
+      max-width: 600px;
+    }
+    label {
+      font-weight: bold;
+      display: block;
+      margin-bottom: 5px;
+    }
+    input, select, textarea {
+      width: 100%;
+      padding: 8px;
+      box-sizing: border-box;
+    }
+    button {
+      padding: 10px 20px;
+      background-color: #6bcc2e;
+      color: white;
+      border: none;
+      cursor: pointer;
+      border-radius: 4px;
+    }
+    </style>
+</head>
+<body>
+     <h1>Nutrition and Public Health — Understanding Daily Dietary Needs</h1>
+     <section>
+        <h2>Why Nutrition Matters</h2>
+        <img src="healthyfoods.jpg" width="400rem"; height="250rem";>
+        <p>Maintaining a balanced diet is essential for public health and personal well-being. Here are some reasons why good nutrition is important:</p>
+        <ul>
+            <li>Supports immune function and prevents malnutrition</li>
+            <li>Reduces the risk of chronic diseases like diabetes and hypertension</li>
+            <li>Improves energy levels and cognitive performance</li>
+            <li>Promotes healthy growth in children and adolescents</li>
+            <li>Enhances productivity and quality of life</li>
+        </ul>
+     </section>
+
+     <section>
+        <h2>Recommended Daily Nutrients</h2>
+        <p>Here is a table showing some important nutrients, their recommended daily intake, and common food sources:</p>
+        <table>
+            <thead>
+                <tr>
+                    <td><strong>Nutrient</strong></td>
+                    <td><strong>Recommended Intake</strong></td>
+                    <td><strong>Common Sources</strong></td>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Protein</td>
+                    <td>50g</td>
+                    <td>Eggs, Fish, Beans</td>
+                </tr>
+                 <tr>
+                    <td>Fiber</td>
+                    <td>25-30g</td>
+                    <td>Whole grains, Vegetables</td>
+                </tr>
+                <tr>
+                    <td>Vitamin C</td>
+                    <td>65-90mg</td>
+                    <td>Citrus fruits, Tomatoes</td>
+                </tr>
+                 <tr>
+                    <td>Calcium</td>
+                    <td>1000mg</td>
+                    <td>Dairy, Leafy green vegetables</td>
+                </tr>
+                <tr>
+                    <td>Iron</td>
+                    <td>18mg</td>
+                    <td>Red meat, Beans, Spinach</td>
+                </tr>
+            </tbody>
+        </table>
+     </section>
+
+     <section>
+        <h2>Dietary Assessment Form</h2>
+        <p>Please fill in the following form to assess your dietary habits:</p>
+        <form action="#" method="POST" autocomplete="on">
+        <div>
+          <label for="fullname">Full Name</label>
+          <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" required />
+        </div>
+
+        <div>
+          <label for="email">Email Address</label>
+          <input type="email" id="email" name="email" placeholder="example@gmail.com" required />
+        </div>
+
+        <div>
+          <label for="age">Age</label>
+          <input type="number" id="age" name="age" min="1" max="120" required />
+        </div>
+
+        <div>
+          <label for="meals">How many meals do you eat daily?</label>
+          <select id="meals" name="meals" required>
+            <option value="">Select an option</option>
+            <option value="1">1 meal</option>
+            <option value="2">2 meals</option>
+            <option value="3">3 meals</option>
+            <option value="4">More than 3 meals</option>
+          </select>
+        </div>
+       
+        <label for="vegetables">How often do you eat vegetables?</label>
+        <div style="display: inline-flex;">
+          <input type="radio" id="daily" name="vegetables" value="Daily" required />
+          <label for="daily">Daily</label>
+          <input type="radio" id="weekly" name="vegetables" value="Weekly" />
+          <label for="weekly">Weekly</label>
+          <input type="radio" id="rarely" name="vegetables" value="Rarely" />
+          <label for="rarely">Rarely</label>
+        </div>
+
+        <div>
+          <label for="feedback">Any dietary challenges or allergies?</label>
+          <textarea id="feedback" name="feedback" rows="4" placeholder="Write your comments here..."></textarea>
+        </div>
+
+        <div>
+          <label for="health-id">Health ID</label>
+          <input type="text" id="health-id" name="health-id" value="PHN2025-001" readonly />
+        </div>
+
+        <div>
+          <button type="submit">Submit Assessment</button>
+        </div>
+      </form>
+     </section>
+
+     <section>
+        <h2>Steps to Improve Your Diet</h2>
+        <p>Improving your nutrition doesn't have to be complicated. Here are some practical steps to get started:</p>
+        <ol>
+            <li>Limit processed foods, excessive salt, and sugar intake.</li>
+            <li>Replace sugary snacks with fruits or nuts.</li>
+            <li>Start your day with a balanced breakfast that includes protein and fiber.</li>
+            <li>Plan your meals ahead to avoid fast food and impulsive eating.</li>
+            <li>Include a variety of vegetables and whole grains in your meals.</li>
+        </ol>
+        <video controls width="500rem" height="300rem" autoplay>
+        <source src="nutrition.mp4" type="video/mp4">
+        </video>
+     </section>
+
+</body>
+</html>
